@@ -1,0 +1,16 @@
+# Entornos virtuales de Python (se recrean con requirements.txt)
+**/.venv/
+**/venv/
+__pycache__/
+*.pyc
+
+# Notebooks: puntos de control automáticos de Jupyter
+.ipynb_checkpoints/
+
+# Bases DuckDB: se regeneran desde los JSON con scripts/01_cargar_operaciones.py
+*.duckdb
+*.duckdb.wal
+
+# traffic.json (2,9 GB) supera el límite de GitHub incluso con LFS.
+# Se versiona comprimido como traffic.json.gz (rastreado por Git LFS).
+Reto 2 (DEC-26)/jsons/traffic.json
