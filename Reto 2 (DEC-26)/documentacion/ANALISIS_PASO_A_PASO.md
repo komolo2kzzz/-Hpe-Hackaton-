@@ -387,7 +387,7 @@ Hay que leer los resultados en dos niveles:
 Desde la carpeta del reto, `Reto 2 (DEC-26)`:
 
 ```powershell
-jsons\.venv\Scripts\python scripts_cargar_operaciones.py
+jsons\.venv\Scripts\python scripts\01_cargar_operaciones.py
 ```
 ```powershell
 jsons\.venv\Scripts\jupyter nbconvert --to notebook --execute --inplace scripts\operaciones_analisis.ipynb
@@ -396,7 +396,7 @@ jsons\.venv\Scripts\jupyter nbconvert --to notebook --execute --inplace scripts\
 jsons\.venv\Scripts\jupyter nbconvert --to html scripts\operaciones_analisis.ipynb --output-dir documentacion
 ```
 ```powershell
-jsons\.venv\Scripts\python scripts_resolver_reto.py
+jsons\.venv\Scripts\python scripts\03_resolver_reto.py
 ```
 
 | Archivo | Contenido |

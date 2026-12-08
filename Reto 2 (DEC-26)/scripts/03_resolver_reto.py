@@ -13,7 +13,7 @@ Reglas (cada una se puede desactivar para ver qué cohorte de señuelos filtra):
   sin_acred  sin acreditación VALID para ese (usuario, partido); REVOKED no autoriza
   partidos3  >= 3 partidos no autorizados
 
-Uso (desde la carpeta del reto):  jsons\.venv\Scripts\python scripts_resolver_reto.py
+Uso (desde la carpeta del reto):  jsons/.venv/Scripts/python scripts/03_resolver_reto.py
 """
 import hashlib
 from pathlib import Path

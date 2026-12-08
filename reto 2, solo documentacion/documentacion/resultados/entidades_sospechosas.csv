@@ -1,0 +1,209 @@
+entidad,kind,status,n_reglas,reglas,max_registros_marcados,up_GB_marcado
+NULO:2883b775-3916-48e3-a459-78f585581b93,DISPOSITIVO,SIN_USER_REF,4,Subida extrema (>1.5×p99.9) | Asiento inexistente en catálogo | Dispositivo sin user_ref | Subida > 3× bajada,72,4.68
+NULO:a32e869d-b276-496f-9037-bd4f0cdf86b6,DISPOSITIVO,SIN_USER_REF,4,Asiento inexistente en catálogo | Dispositivo sin user_ref | Subida extrema (>1.5×p99.9) | Subida > 3× bajada,72,4.68
+NULO:d2f9c28a-aa62-466c-8756-79987324d2ed,DISPOSITIVO,SIN_USER_REF,4,Asiento inexistente en catálogo | Subida > 3× bajada | Subida extrema (>1.5×p99.9) | Dispositivo sin user_ref,72,4.68
+NULO:72233dc2-d337-4ea4-811e-3a2c89c1ec0f,DISPOSITIVO,SIN_USER_REF,4,Dispositivo sin user_ref | Asiento inexistente en catálogo | Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.68
+b01b1284-6cf7-40ec-b025-a4ba26426753,SUBSCRIBER,ACTIVE,4,Sesión con minutos faltantes (llegada tardía / desfase) | Subida > 3× bajada | Tráfico fuera de la ventana del evento | Subida extrema (>1.5×p99.9),20,1.3
+27810e60-9956-48b0-a286-3ff844de90ff,SUBSCRIBER,ACTIVE,4,Subida extrema (>1.5×p99.9) | Sesión con minutos faltantes (llegada tardía / desfase) | Tráfico fuera de la ventana del evento | Subida > 3× bajada,20,1.3
+d044bf12-1e68-4e22-8b0e-908e7e0ca442,SUBSCRIBER,ACTIVE,4,Subida > 3× bajada | Subida extrema (>1.5×p99.9) | Sesión con minutos faltantes (llegada tardía / desfase) | Tráfico fuera de la ventana del evento,20,1.3
+5e297232-e2dd-4112-9d9b-1057be13dedf,SUBSCRIBER,ACTIVE,4,Subida > 3× bajada | Subida extrema (>1.5×p99.9) | Sesión con minutos faltantes (llegada tardía / desfase) | Tráfico fuera de la ventana del evento,20,1.3
+5ee84510-5399-462f-9ae0-7791a52ad623,SUBSCRIBER,INACTIVE,3,Usuario INACTIVE con tráfico | Subida > 3× bajada | Subida extrema (>1.5×p99.9),1200,6.39
+76c51bcb-8ba6-4442-a692-3c9b5b289990,SUBSCRIBER,INACTIVE,3,Usuario INACTIVE con tráfico | Subida extrema (>1.5×p99.9) | Subida > 3× bajada,1200,6.38
+19b04762-a40b-4fe2-8ba4-6c8310da1fdf,SUBSCRIBER,INACTIVE,3,Subida > 3× bajada | Usuario INACTIVE con tráfico | Subida extrema (>1.5×p99.9),1200,6.35
+8622d5c5-da01-4f7e-ad76-b2236ba4d6a2,SUBSCRIBER,INACTIVE,3,Subida extrema (>1.5×p99.9) | Usuario INACTIVE con tráfico | Subida > 3× bajada,1200,6.34
+70781eb4-26d6-4463-a741-38c5fef7e9f9,SUBSCRIBER,ACTIVE,3,Subida extrema (>1.5×p99.9) | Bajada extrema (>1.5×p99.9) | Subida > 3× bajada,72,4.68
+a51e2026-4a2c-41fd-878b-0ad3e308072c,SUBSCRIBER,ACTIVE,3,Subida > 3× bajada | AP no catalogado (rogue AP) | Subida extrema (>1.5×p99.9),72,4.68
+d42b6244-4d2b-468f-b3e8-b1c5f63bbdc9,SUBSCRIBER,ACTIVE,3,Subida > 3× bajada | AP no catalogado (rogue AP) | Subida extrema (>1.5×p99.9),72,4.68
+6592daff-8635-4a8f-bc91-6c6f3444b630,SUBSCRIBER,ACTIVE,3,Subida > 3× bajada | Subida extrema (>1.5×p99.9) | AP no catalogado (rogue AP),72,4.68
+29d56e5d-6b5b-4694-a483-097453f7af3b,SUBSCRIBER,ACTIVE,3,Subida extrema (>1.5×p99.9) | Bajada extrema (>1.5×p99.9) | Subida > 3× bajada,72,4.68
+6ec6b9fe-2659-49ee-94f0-89370dc6776d,SUBSCRIBER,ACTIVE,3,Subida extrema (>1.5×p99.9) | Subida > 3× bajada | Bajada extrema (>1.5×p99.9),72,4.68
+73261415-6c5b-454e-a8a8-0d4a05a39c3c,SUBSCRIBER,ACTIVE,3,Bajada extrema (>1.5×p99.9) | Subida extrema (>1.5×p99.9) | Subida > 3× bajada,72,4.68
+47bd5db7-7fb6-4122-a84e-66bff9e96214,SUBSCRIBER,ACTIVE,3,Subida > 3× bajada | Subida extrema (>1.5×p99.9) | AP no catalogado (rogue AP),72,4.68
+a067112b-f6a8-4c80-94e5-1d807366fe9c,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,78,5.07
+b5698677-86df-48d4-b857-9c2f2297ad8e,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),78,5.07
+85e71d1a-8783-42d7-9d5d-df837f161c9d,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),78,5.07
+ecd3c4db-4776-48a0-9dcc-7b03fe8b4391,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),78,5.07
+c8758add-0252-4a80-aa62-3b92ea275cb4,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),78,5.07
+7da02a89-53c7-425c-a000-3a9bb77bda8c,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),78,5.07
+a0010cc0-7e9e-44b5-a133-888f26b96859,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,72,4.68
+9da9d52e-350b-4969-9ac5-0f94b083cd22,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.68
+65ce4763-6b69-4c52-873e-237827a41faf,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.68
+5ba7ad15-eaa5-4bb8-a9dc-02a0b89fc168,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,72,4.68
+35b6f164-6384-4a45-b05c-a054399e0f3d,STAFF,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,72,4.68
+d85f307b-00ee-4a10-9bc6-25597d953fbe,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.68
+b56ee731-a0ab-41e2-b9df-2caeee8063d7,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.68
+1825410b-b6b5-4a80-b6c8-4fbc1727924c,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.68
+42c47c72-b083-466a-a30a-6e460f614384,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,72,4.68
+fbea8a05-5755-41eb-b203-e6157bbc9b64,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.68
+4c35cd41-9665-423d-8d55-60fc9fbc745d,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,72,4.68
+1c60d191-2ea9-478f-a73a-f8c9945f5c84,STAFF,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.68
+1782cc94-be99-44fd-aa43-87433ce4fede,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.68
+77a9cee6-561c-4df6-a588-79600413775d,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.68
+b7081884-721b-456c-9fef-aa3305bce915,STAFF,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.68
+28ee7d79-a656-431b-adc7-ec19a94ec166,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.68
+e8ae57f2-3977-4483-a35f-5984ab6fc6ee,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,72,4.68
+6a06d650-36df-47ca-8c39-46af3f552524,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,72,4.68
+d241cf19-5df6-4598-941a-389db4c227d4,STAFF,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,72,4.68
+adb30dcd-97fa-46b9-b50d-fc054156e8cb,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.68
+0bc59743-e353-4233-885a-3d38cbe192be,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,72,4.32
+e7fa5053-ccfc-44cb-b0ef-fe2a5f3f64b0,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,72,4.32
+d7d95cef-9d59-4ee0-889e-c7f11a08e3f7,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.32
+5a24d188-a37b-49c6-a735-924efe8b568b,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),72,4.32
+791477f4-374e-461b-bc94-8c4ae5d3f787,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),60,3.9
+d9a02368-8c5b-488a-aa70-f2d9f24b5fe7,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,60,3.9
+eda20183-22b4-4c31-aaa4-6529f612b327,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,60,3.9
+6f333cac-0054-4bc9-8e05-167938d50b15,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,60,3.9
+24ff72a4-38e6-4714-885f-7c03566be821,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),60,3.9
+178024bf-b57d-41e4-9080-0e432a4282e1,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),60,3.9
+8028225f-d3b2-4dc0-be8a-a18a85d00e14,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,60,3.9
+e325b266-2b59-420b-9e02-aa9733b0ae9e,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),60,3.9
+be2fa60d-e2aa-4721-8645-c2e63e9d52b5,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,60,3.9
+bb78b758-4c46-4b9c-8517-b555a9e362c8,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,60,3.9
+8e671884-1227-419d-8f08-1a1d5e7aa3dd,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,54,3.51
+5c2d9ffc-9d11-4474-a321-6d076aa79b3b,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,54,3.51
+003dae26-daec-483a-ae84-d02ed15903e8,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,54,3.51
+ce06259a-af73-4898-82ed-55f52dcba8a4,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,54,3.51
+0827afbd-a369-44af-9d1c-92223f37c4d8,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,44,2.86
+c99b6bdc-096d-4b21-8879-656ace398b45,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,44,2.86
+e2ccbea7-8643-46f4-aac6-1cbe744c9092,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),44,2.86
+22d17a53-7d2f-449a-8dbb-67418c4251d2,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),44,2.86
+17f311ff-2153-4936-8cdb-6f9468756f1e,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,44,2.86
+1b817564-61cc-43f6-80e1-092d4c6f0e97,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),44,2.86
+7aae5342-4b3d-4f79-bfc8-e843bf356539,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,30,1.95
+c218e482-5cf0-4992-b44f-da723866cff9,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),30,1.95
+0e9a4956-f413-49b7-a8d9-3d87debab179,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,30,1.95
+924646c9-932b-481c-8376-aea8e6193ed9,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,30,1.95
+bef61985-81f8-44b5-99ec-6e708136ec4d,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),30,1.95
+9c181c2f-a04f-438d-b5cf-62973bb5aeab,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),30,1.95
+b4b5202b-e228-464e-9ea9-79027f691b80,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),24,1.56
+c16f1eba-283f-49cd-a685-b794dff43e26,SUBSCRIBER,ACTIVE,2,Subida extrema (>1.5×p99.9) | Subida > 3× bajada,24,1.56
+96d69052-ecf2-4c9f-85d7-8d8d242134d1,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),24,1.56
+eb73f7f0-7001-414a-bfed-3f4789e11d65,SUBSCRIBER,ACTIVE,2,Subida > 3× bajada | Subida extrema (>1.5×p99.9),24,1.56
+676bdc6f-db03-473f-ad6c-dbaaffbfd8a6,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.9
+00a92947-fc97-4179-813e-e51c76f05709,STAFF,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.88
+7d79d39c-2383-4357-bd0f-9b594fba186c,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.87
+ed3824e6-f553-4054-901f-570d4a1d2cf6,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.86
+39692a95-481a-4a48-bcfc-fe12f5f01532,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.86
+5f0d034e-1ec1-4901-85c0-ecac76aca021,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.86
+83def7ee-3ca5-4c29-bb70-d51ecca9dfb0,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.86
+fc100a11-3b02-419b-9e57-9d38cb3565ec,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.85
+36e61c1d-fb7b-4838-91c0-76add08f6a34,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.85
+87040705-bdb6-4184-b814-1ac0a3777c5e,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.85
+d97e74cc-9b06-4fcf-9ad1-c1e73daf9f16,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.85
+ecd135a5-4252-41dd-8885-828511667c47,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.85
+9265ded2-139f-4c91-b24c-56f6e92b5df1,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.85
+4ca47dea-557b-4c8b-bc0d-4eaa69738193,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.85
+44cdd41e-8722-43a5-bf0f-d6ddfd497538,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.84
+d186d68d-5445-41e0-ade6-5999d58e2f60,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.84
+48157377-5dfc-4c49-b29c-f226fd58d312,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.84
+c08fdde8-56f4-4e27-bfac-298c1c53c0f5,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.84
+8e934f36-35af-4eee-8796-f8f2d05686c5,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.84
+78b6cb79-8435-48b9-885b-ab2be599dbfe,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.84
+88e06f79-bd85-4831-8e03-4a8d2c422a6c,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.83
+8195a0e3-5132-4857-ae77-bec768dc1a80,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.83
+ce7d6c94-ac04-4490-893c-8d84e1d56e11,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.83
+8713a1b2-83ee-435d-b0b5-1610c4846701,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.83
+9fef79df-3f72-4763-a194-1c4a9108f5d5,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.83
+301e4481-762d-4ab3-bdf6-a4297eb6aad3,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.83
+dd8ce1ed-19d7-4f66-ab31-59635d8f902c,STAFF,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.82
+7981156e-6c13-488b-9990-5506930df2f5,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.82
+16e72bb0-9962-4374-b829-0549f8d10872,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.82
+6be397b7-22e6-4f1c-9e77-e707c3a985df,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.82
+fe004d5c-eb33-4ffd-902f-cf2d1e85cb2c,STAFF,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.82
+6996f896-1f75-456f-9256-eca2860ac4b9,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.82
+e09b009b-1283-4540-a0d2-75fa27b31de0,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.82
+d37b0685-c460-46bc-9d6b-36831a429e40,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.82
+85297486-b053-4877-b9b8-822759c9ea46,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.82
+08e19e92-c598-4661-a5cb-163948c87acd,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.82
+526b877b-2726-4ef0-a20e-cb0f5d8416a6,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.82
+21f6a85e-0d5b-4a69-9f73-632e5678757c,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.82
+8d054062-621a-4f6c-841e-3ef0456926ec,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+772beb8d-d135-4309-820c-d5df88fdb7e9,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+a1356682-b569-4b54-b231-00c35d3da98c,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+69152ddb-b563-4a90-a16c-642af9f3dc90,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+92bcd9f4-141f-4649-912b-4212175deec8,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+e0fb101a-0a3a-49fa-be52-37fd583535df,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+ea6a8d4f-42be-4f4c-b378-a3adaabf09a5,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+1641c285-ef45-4660-9b01-a92f49b54ea2,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+9a943092-f0b0-4557-acaf-ee3bbab6a35c,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+f17d7646-7336-477d-a924-a10bfcc77ec7,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+b515ad93-c66d-4664-84bb-d3a7c4c4bb7d,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+2f7c7702-d56b-410d-a8c0-26b2aa6b3b92,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+85ef925b-51c7-48db-89e0-35c81ef39c01,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+ed507dfa-77c6-41c9-9171-0f760237b5db,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+b457350a-5cb4-433a-a951-b2a889348805,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.81
+a55b4fe4-1338-44f0-9800-79afb2c197fb,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+5d5ef82e-bf52-4624-9049-c2b450618f07,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+46f1e1f3-7fe2-4e94-8c84-989b61e060ce,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+bd19ac8a-db00-43bb-90e2-7af5fb732f7a,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+656e6796-bf46-4d5c-b24d-898e7a8467be,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+a4c37c63-f6d0-47d5-989d-e56218aa18fe,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+602bb4a3-117f-4aca-8b53-5e49ca2f7767,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+2dd691d7-6f79-474a-a45c-0e6dc651e559,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+c4945115-737e-4897-bb1b-2ebf553aa792,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+24b5835f-feec-4eb9-82bb-b02f372d5e7b,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+f02cdbc7-af67-4ab8-9d29-66dbe95371cc,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+5aeadfc9-4fd5-411a-a78c-f557b7658eb6,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+152353e7-0ca3-4428-a6f5-430bc5f9ffce,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+c87a45c6-41c4-4464-94af-11bd65d51271,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+1bed864d-3d14-4b97-9ff0-2a442bd887d0,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+4ad719de-54cc-4d99-86ec-dcb539229463,STAFF,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+20687319-58c7-4bcf-9b53-e4619127944d,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+c2518832-8ad3-4e61-b0db-9c633cf1563f,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+d6ef0ba3-ed3c-401b-b806-07539ab9ce77,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+e35bc6fc-cfba-40d6-ac3b-e4bbf02c55b1,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.8
+61b8157e-3f27-45ea-b7bd-87e27eecdd6a,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+481cd52b-0cd0-4008-9d82-8b337443c3fe,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+42d9850f-9ff7-46a3-8882-4ceb6f12041c,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+53b34779-9d2f-4a39-9558-88468129a122,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+09d2d19c-11bf-408e-b191-0ddedcc15ddd,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+4d24d341-b7c4-4925-b704-2466858c6b35,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+547dafcf-f15c-45e5-8e85-908634e716ed,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+dffc630e-88db-4763-b971-dc16bc93c59b,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+2e5e2d56-6ee6-44dd-9c30-8a80d0851a8f,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+397ffde8-1f0e-476f-9288-87ab1088bd8c,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+48870fb8-df6b-4849-b237-e270880fe14e,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+1204f1d5-9296-40c3-b9f0-ca01598c2ce8,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+f908b23b-ab29-4a70-a363-e69891aab5a8,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+4ed1e689-8a29-47d4-914a-984be047588a,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+0e7e5447-f8ca-46e0-80e2-5ccbef4691ef,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+10bbde59-cbcc-4528-90e5-389e34c1c71c,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+a2c95e37-5a29-49e8-956e-3b024d8467c1,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+3c6efb36-eec4-4770-8b24-c83647fe7eb7,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+05a68eed-13c8-4155-ab44-52adab172be5,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.79
+d31a921c-8906-4f8b-be91-061a2eed0995,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.78
+c9498522-fdc1-4f9a-8bfe-bc49a6019e83,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.78
+625880c3-419c-437d-b358-665cb8c6d84b,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.78
+f5d9b771-dda4-4b38-9598-42ea14b8ef16,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.78
+f9011258-f1ff-405a-8461-c756549cd186,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.78
+931e4533-81b1-4eb6-8108-2003987d3920,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.78
+d894cc16-0341-49cd-bc59-6d6a81ad8459,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.78
+5227eafd-9e8b-4c17-b035-6a8a5bb7d615,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.78
+c000bfbe-7621-411e-aa16-314ec02d6f52,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.78
+43892287-a994-4ca8-936f-393df4e79a36,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.78
+2479ea41-af07-44d8-ad52-34f8e1d71a0c,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.78
+7ad3d4f8-7359-4411-9333-b0d76846afc8,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.78
+ea3e4011-9267-4e1b-a592-1c0e5a4a9749,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.78
+6aef2bc4-500f-4954-8e19-0bd51eb289f2,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.78
+4aa0510c-f3d1-49bc-893b-3f997df55b71,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.77
+0475da14-2a0c-45e7-bdc8-b54ffa400b42,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.77
+cde50136-966b-4826-9c02-be98a2d18264,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.77
+2ffcc8f5-fed9-474b-bae4-87af93a44565,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.77
+4e5d0a87-273d-449d-9a5f-c5b103e04739,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.77
+97ae3234-a137-43fc-8009-30f4bdf2fcb7,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.77
+c6e26bce-85cb-4f98-93c1-11c14216eb9b,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.77
+f6db445d-1831-4b40-9b11-64a5d6dcffce,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.77
+eaf13665-50ff-41d5-b40f-47739e398224,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.77
+658aaf85-46b4-42d5-b2ac-a7dcf07d0d33,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.77
+4b0bb4f7-9a3b-4570-8e6e-1363d9919e94,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.77
+211138ef-1b3f-4931-83b0-6125c1396e04,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.77
+a3622a72-20bb-428c-9740-f2199302e4f1,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.76
+3b89a12f-2097-4794-8e0e-65dfc076832e,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.76
+f6486c62-2cae-44cb-acc4-1bd0dc15fff4,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.75
+b2ab8d6d-b8d0-42b9-9b35-32bb662ee999,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.74
+039f87c7-27e7-425e-a081-3f65803f4c64,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.74
+1ec675d0-c23f-415b-b4b0-3b352f094fc7,SUBSCRIBER,INACTIVE,1,Usuario INACTIVE con tráfico,1200,1.74
+02e67a8f-9547-4472-9197-6f78d00c962c,SUBSCRIBER,ACTIVE,1,Sesión con minutos faltantes (llegada tardía / desfase),72,
+5e557096-8921-4e1a-aa30-12ee387ed7f9,SUBSCRIBER,ACTIVE,1,Sesión con minutos faltantes (llegada tardía / desfase),72,
+c699577f-c728-4f8e-9a69-391eb7857d90,SUBSCRIBER,ACTIVE,1,Sesión con minutos faltantes (llegada tardía / desfase),72,
+81f579aa-01e3-452e-ac3c-de99f36a8a86,SUBSCRIBER,ACTIVE,1,Sesión con minutos faltantes (llegada tardía / desfase),72,

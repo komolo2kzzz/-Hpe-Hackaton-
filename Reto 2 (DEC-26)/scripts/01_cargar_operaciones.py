@@ -1,7 +1,7 @@
 """Fase 1 - Carga todas las colecciones JSON (JSONL / Extended JSON de MongoDB) en la base
 analítica local DuckDB `operaciones.duckdb`, normalizando $oid, $date y $numberLong.
 
-Uso (desde la carpeta del reto):  jsons\.venv\Scripts\python scripts_cargar_operaciones.py
+Uso (desde la carpeta del reto):  jsons/.venv/Scripts/python scripts/01_cargar_operaciones.py
 """
 import os
 import time

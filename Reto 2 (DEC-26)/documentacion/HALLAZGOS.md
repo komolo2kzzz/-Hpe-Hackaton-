@@ -69,8 +69,8 @@ El notebook `scripts/operaciones_analisis.ipynb` se edita directamente: tiene 12
 Desde la carpeta del reto, `Reto 2 (DEC-26)`:
 
 ```powershell
-jsons\.venv\Scripts\python scripts_cargar_operaciones.py      # JSON -> jsons\operaciones.duckdb
+jsons\.venv\Scripts\python scripts\01_cargar_operaciones.py      # JSON -> jsons\operaciones.duckdb
 jsons\.venv\Scripts\jupyter nbconvert --to notebook --execute --inplace scripts\operaciones_analisis.ipynb
 jsons\.venv\Scripts\jupyter nbconvert --to html scripts\operaciones_analisis.ipynb --output-dir documentacion
-jsons\.venv\Scripts\python scripts_resolver_reto.py         # respuesta del reto y clave
+jsons\.venv\Scripts\python scripts\03_resolver_reto.py         # respuesta del reto y clave
 ```
