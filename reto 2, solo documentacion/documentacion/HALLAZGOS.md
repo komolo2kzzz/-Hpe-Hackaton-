@@ -3,11 +3,11 @@
 > **Versión solo documentación.** Esta copia no incluye los registros de la base de datos (los 6 JSON exportados de MongoDB, `jsons/operaciones.duckdb` ni `resultados/alertas_registro.parquet`). No se proveen por temas de almacenamiento y practicidad: suman unos 3 GB, y `traffic.json` (2,9 GB) supera el límite de GitHub incluso con Git LFS. Todas las cifras, tablas y gráficos de este documento se obtuvieron con los datos completos. Para reproducir el análisis, consulta [`../jsons/README.md`](../jsons/README.md).
 
 **Datos:** 13 eventos · 516 sectores/AP · 26 000 asientos · 25 000 usuarios (25 032 entradas en `seat_history`) · 150 acreditaciones por partido · **7 200 000** registros de `traffic` (10 eventos × 120 min × ~6 000 conexiones).
-**Origen:** colecciones exportadas de la VM; el proceso, con capturas, está en [PROCESO_VM.md](PROCESO_VM.md). **Base:** `jsons/operaciones.duckdb` (366 MB, se carga en unos 27 s; no incluida en esta versión). **Detalle y gráficos:** `scripts/operaciones_analisis.ipynb` / [operaciones_analisis.html](operaciones_analisis.html), con los gráficos en [`artefactos/graficos/`](artefactos/graficos/). **Exportes:** [`resultados/`](resultados/).
+**Origen:** colecciones exportadas de la VM; el proceso, con capturas, está en [PROCESO_VM.md](PROCESO_VM.md). **Base:** `jsons/operaciones.duckdb` (366 MB, se carga en unos 27 s; no incluida en esta versión). **Detalle y gráficos:** [`scripts/operaciones_analisis.ipynb`](../scripts/operaciones_analisis.ipynb) / [operaciones_analisis.html](operaciones_analisis.html), con los 12 gráficos en `artefactos/graficos/` (del [`01`](artefactos/graficos/01_trafico_por_minuto.png) al [`12`](artefactos/graficos/12_reto_abonados_y_senuelos.png)). **Exportes** en `resultados/`: [`reto_abonados.csv`](resultados/reto_abonados.csv), [`reto_clave.txt`](resultados/reto_clave.txt), [`reto_senuelos.csv`](resultados/reto_senuelos.csv), [`entidades_sospechosas.csv`](resultados/entidades_sospechosas.csv), [`alertas.csv`](resultados/alertas.csv).
 
 ## Respuesta del reto (Fase 6)
 **Clave: `bf45694eb384f185b694`** (SHA-256 `bf45694eb384f185b694d1e4637d3c864fe92c2bd6af2d8a025f5160f8d41a5a`).
-Son **24 abonados**, calculados con `scripts/03_resolver_reto.py` sobre la base local. La lista y la cadena exacta están en `resultados/reto_abonados.csv` y `resultados/reto_clave.txt`.
+Son **24 abonados**, calculados con [`scripts/03_resolver_reto.py`](../scripts/03_resolver_reto.py) sobre la base local. La lista y la cadena exacta están en [`resultados/reto_abonados.csv`](resultados/reto_abonados.csv) y [`resultados/reto_clave.txt`](resultados/reto_clave.txt).
 
 Reglas aplicadas: los 6 últimos partidos `FIRST_TEAM_HOME` + `FINISHED` en `RECINTO_01` (del 24-10 al 28-11); minutos con `start_at <= minute < end_at`; AP de un sector habilitado de `RECINTO_01`; subida ≥ 60 000 000 bytes y ≥ 4 × bajada; ≥ 10 minutos por partido; abonado `SUBSCRIBER` y `ACTIVE`; sin acreditación `VALID` para ese partido (`REVOKED` no autoriza); ≥ 3 partidos.
 
@@ -59,14 +59,14 @@ Casi todas estas anomalías son los señuelos del reto (ver la tabla anterior). 
 **Controles en cero (correctos):** duraciones negativas o mayores de 60 s, bytes negativos, bytes con duración 0, usuarios inexistentes, asientos FREE o VACATED con tráfico, asiento no asignado en `seat_history`, el mismo usuario en más de un AP o asiento en el mismo minuto, y un asiento compartido entre varios usuarios.
 
 ## Ranking de entidades
-`resultados/entidades_sospechosas.csv` (tabla `entidades_sospechosas`) lista **208 entidades**. Por número de reglas que cumplen, de más a menos sospechosas:
+[`resultados/entidades_sospechosas.csv`](resultados/entidades_sospechosas.csv) (tabla `entidades_sospechosas`) lista **208 entidades**. Por número de reglas que cumplen, de más a menos sospechosas:
 - **4 reglas:** los 4 dispositivos `NULO:*` y los 4 usuarios del desfase a las 22:00 (`b01b1284…`, `d044bf12…`, `27810e60…`, `5e297232…`).
 - **3 reglas:** 4 usuarios INACTIVE con subida extrema (`5ee84510…`, `76c51bcb…`, `19b04762…`, `8622d5c5…`), 4 usuarios de *rogue AP* (`6592daff…`, `47bd5db7…`, `a51e2026…`, `d42b6244…`) y 4 usuarios con bajada extrema (`73261415…`, `6ec6b9fe…`, `29d56e5d…`, `70781eb4…`).
 - **2 reglas:** 60 usuarios con subida extrema y relación anómala.
 - **1 regla:** 124 usuarios INACTIVE y 4 sesiones con llegada tardía.
 
 ## Cómo reproducir
-El notebook `scripts/operaciones_analisis.ipynb` se edita directamente: tiene 12 gráficos en matplotlib que se guardan en `documentacion/artefactos/graficos/`. `scripts/02_construir_notebook.py` es la versión anterior (Plotly); ahora genera un archivo aparte, `operaciones_analisis_v1_plotly.ipynb`, y no reemplaza el actual.
+El notebook [`scripts/operaciones_analisis.ipynb`](../scripts/operaciones_analisis.ipynb) se edita directamente: tiene 12 gráficos en matplotlib que se guardan en `documentacion/artefactos/graficos/`. [`scripts/02_construir_notebook.py`](../scripts/02_construir_notebook.py) es la versión anterior (Plotly); ahora genera un archivo aparte, `operaciones_analisis_v1_plotly.ipynb`, y no reemplaza el actual.
 
 Primero hay que copiar los datos en `jsons/` (ver [`../jsons/README.md`](../jsons/README.md)). Luego, desde la carpeta `reto 2, solo documentacion`:
 

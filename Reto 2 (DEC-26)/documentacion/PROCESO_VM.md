@@ -2,7 +2,7 @@
 
 Este documento reconstruye, con 30 capturas de pantalla, cómo se sacaron los datos de la máquina virtual del reto. Recorre el acceso, la recuperación del servicio de MongoDB, la exploración de la base y la exportación de las colecciones a los archivos JSON que después se analizan en [ANALISIS_PASO_A_PASO.md](ANALISIS_PASO_A_PASO.md).
 
-Las capturas están en [`artefactos/capturas_vm/`](artefactos/capturas_vm/), numeradas en el orden lógico del proceso. Cada una conserva su nombre original, que es la descripción escrita por quien la tomó; aquí aparece como "Nombre original".
+Las capturas están en `artefactos/capturas_vm/` (cada una tiene su enlace en su sección), numeradas en el orden lógico del proceso. Cada una conserva su nombre original, que es la descripción escrita por quien la tomó; aquí aparece como "Nombre original".
 
 > **Aviso:** las capturas 10 y 24 muestran la contraseña del usuario de MongoDB del reto. No publiques esta carpeta ni la subas a un repositorio público sin tapar esas partes.
 

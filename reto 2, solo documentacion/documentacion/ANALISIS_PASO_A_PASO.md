@@ -4,7 +4,7 @@
 
 Este documento explica cómo se analizaron los datos de tráfico de red del recinto: desde la carga de los archivos JSON hasta la respuesta final del reto. Para cada paso se dice qué se hizo, por qué se hizo así, qué se encontró y cómo se interpreta.
 
-Acompaña al notebook `scripts/operaciones_analisis.ipynb`, que tiene 12 gráficos guardados en [`artefactos/graficos/`](artefactos/graficos/). Todas las cifras de este documento salen de ese notebook o de consultas directas a `jsons/operaciones.duckdb`, que no se incluye en esta versión.
+Acompaña al notebook [`scripts/operaciones_analisis.ipynb`](../scripts/operaciones_analisis.ipynb), que tiene 12 gráficos guardados en `artefactos/graficos/` (del [`01`](artefactos/graficos/01_trafico_por_minuto.png) al [`12`](artefactos/graficos/12_reto_abonados_y_senuelos.png); su versión HTML es [operaciones_analisis.html](operaciones_analisis.html)). Todas las cifras de este documento salen de ese notebook o de consultas directas a `jsons/operaciones.duckdb`, que no se incluye en esta versión.
 
 ---
 
@@ -48,12 +48,12 @@ Los datos son colecciones de MongoDB exportadas a archivos JSON, con un document
 ## 2. Fase 1: carga de los datos
 
 ### Qué se hizo
-El script `scripts/01_cargar_operaciones.py` lee cada archivo y lo guarda en una base local de DuckDB, `jsons/operaciones.duckdb`. La carga completa tarda unos 30 segundos y la base ocupa 366 MB.
+El script [`scripts/01_cargar_operaciones.py`](../scripts/01_cargar_operaciones.py) lee cada archivo y lo guarda en una base local de DuckDB, `jsons/operaciones.duckdb`. La carga completa tarda unos 30 segundos y la base ocupa 366 MB.
 
 ### Por qué así
 - **DuckDB en lugar de pandas.** Cargar 7,2 millones de filas en pandas necesita varios GB de RAM, y el equipo tenía unos 1,8 GB libres. DuckDB lee el JSON por partes, guarda los datos por columnas y responde las consultas con agregados sin cargar todo en memoria. Se le puso un límite de 3 GB.
 - **Normalizar el formato de MongoDB.** El JSON exportado guarda los identificadores como `{"$oid": "..."}`, las fechas como `{"$date": "2026-10-17T20:00:00Z"}` y a veces los enteros como `{"$numberLong": "..."}`. Tres funciones SQL (`mongo_oid`, `mongo_ts` y `mongo_int`) convierten esos valores a texto, fecha (UTC) y entero. Así se pueden comparar fechas y sumar bytes sin errores de tipo.
-- **Leer primero cada campo como JSON genérico.** El script `scripts/00_perfil_tipos.py` revisó qué tipo de dato trae cada campo en la práctica. Así ningún valor con un formato raro se pierde ni se convierte mal en silencio.
+- **Leer primero cada campo como JSON genérico.** El script [`scripts/00_perfil_tipos.py`](../scripts/00_perfil_tipos.py) revisó qué tipo de dato trae cada campo en la práctica. Así ningún valor con un formato raro se pierde ni se convierte mal en silencio.
 
 ### Una decisión importante: dos tablas distintas
 Los usuarios traen embebida una lista `seat_history`. Esa lista se separó en su propia tabla, **`seat_history`**, con una fila por cada vez que un usuario tuvo un asiento asignado.
@@ -156,13 +156,13 @@ Cada gráfico se diseñó para que la anomalía se vea a simple vista. Por eso s
 
 | Gráfico | Qué muestra | Por qué está diseñado así | Qué revela |
 |---|---|---|---|
-| **01. Tráfico por minuto** | Bajada y subida en paneles separados | La bajada (unos 39 GB/min) y la subida (unos 9 GB/min) en un mismo eje ocultan los picos de subida | Los 6 partidos objetivo suben hasta **13,7 GB/min** entre los minutos 0 y 24 (+52 % sobre la base de 9,05 GB/min). La bajada no cambia. **El tráfico extra es solo de subida** |
-| **02. Conexiones por minuto** | Vista completa y una ampliación de 5 994 a 6 001 | En la escala de 0 a 6 000, perder 4 conexiones no se ve | Siempre hay 6 000 conexiones por minuto, salvo **5 996 en el minuto 118 (21:58)** y **4 en el minuto 120 (22:00)**, en los 10 eventos |
-| **03. Distribución de bytes** | El rango normal y la cola extrema en paneles separados | En un eje de 0 a 65 MB, el rango normal queda aplastado | Subida y bajada son uniformes en su rango normal. La cola tiene **solo 3 valores exactos**: 59 999 999 B (288 registros), 65 000 000 B (4 496) y 20 000 000 B de bajada (288) |
-| **04. Comparación de eventos** | Subida total y diferencia frente a la base | Los totales difieren menos del 1 %; la diferencia contra la base lo hace visible | Los 6 partidos objetivo tienen entre 33 y 50 GB extra. El cancelado, el de RECINTO_02 y el concierto quedan en la base |
-| **05. Mapas de calor** | MB por conexión según nivel y bloque de 10 min; diferencia de subida por evento y bloque | Con GB totales, un grupo pequeño desaparece al lado de niveles con 112 sectores | Los AP no catalogados mueven **75 MB por conexión, frente a unos 8 MB** en el resto. En los partidos objetivo resaltan los bloques de 0 y 10 minutos |
-| **06. AP y zonas** | Los 12 AP con más MB por conexión y el promedio por tipo de zona | Normalizar por conexión evita que gane el AP con más clientes | Todas las zonas reales están entre 8,02 y 8,06 MB por conexión. Los 4 AP falsos mueven **9,3 veces** eso (65 MB de subida y 10 de bajada) |
-| **07. Top 20 usuarios** | Ranking por subida y por consumo total frente a la mediana | La mediana (1,81 GB de subida y 9,61 GB en total) da la escala de cada desvío | Arriba están los 4 dispositivos sin usuario (18,7 GB) y varios abonados con unos 6,4–6,8 GB de subida, entre 3,5 y 3,8 veces la mediana. Varios de ellos son los culpables finales |
+| **[01. Tráfico por minuto](artefactos/graficos/01_trafico_por_minuto.png)** | Bajada y subida en paneles separados | La bajada (unos 39 GB/min) y la subida (unos 9 GB/min) en un mismo eje ocultan los picos de subida | Los 6 partidos objetivo suben hasta **13,7 GB/min** entre los minutos 0 y 24 (+52 % sobre la base de 9,05 GB/min). La bajada no cambia. **El tráfico extra es solo de subida** |
+| **[02. Conexiones por minuto](artefactos/graficos/02_conexiones_por_minuto.png)** | Vista completa y una ampliación de 5 994 a 6 001 | En la escala de 0 a 6 000, perder 4 conexiones no se ve | Siempre hay 6 000 conexiones por minuto, salvo **5 996 en el minuto 118 (21:58)** y **4 en el minuto 120 (22:00)**, en los 10 eventos |
+| **[03. Distribución de bytes](artefactos/graficos/03_distribucion_bytes.png)** | El rango normal y la cola extrema en paneles separados | En un eje de 0 a 65 MB, el rango normal queda aplastado | Subida y bajada son uniformes en su rango normal. La cola tiene **solo 3 valores exactos**: 59 999 999 B (288 registros), 65 000 000 B (4 496) y 20 000 000 B de bajada (288) |
+| **[04. Comparación de eventos](artefactos/graficos/04_eventos_subida_y_estado.png)** | Subida total y diferencia frente a la base | Los totales difieren menos del 1 %; la diferencia contra la base lo hace visible | Los 6 partidos objetivo tienen entre 33 y 50 GB extra. El cancelado, el de RECINTO_02 y el concierto quedan en la base |
+| **[05. Mapas de calor](artefactos/graficos/05_heatmaps_nivel_y_subida_delta.png)** | MB por conexión según nivel y bloque de 10 min; diferencia de subida por evento y bloque | Con GB totales, un grupo pequeño desaparece al lado de niveles con 112 sectores | Los AP no catalogados mueven **75 MB por conexión, frente a unos 8 MB** en el resto. En los partidos objetivo resaltan los bloques de 0 y 10 minutos |
+| **[06. AP y zonas](artefactos/graficos/06_aps_y_zonas_rogue.png)** | Los 12 AP con más MB por conexión y el promedio por tipo de zona | Normalizar por conexión evita que gane el AP con más clientes | Todas las zonas reales están entre 8,02 y 8,06 MB por conexión. Los 4 AP falsos mueven **9,3 veces** eso (65 MB de subida y 10 de bajada) |
+| **[07. Top 20 usuarios](artefactos/graficos/07_top20_usuarios_subida.png)** | Ranking por subida y por consumo total frente a la mediana | La mediana (1,81 GB de subida y 9,61 GB en total) da la escala de cada desvío | Arriba están los 4 dispositivos sin usuario (18,7 GB) y varios abonados con unos 6,4–6,8 GB de subida, entre 3,5 y 3,8 veces la mediana. Varios de ellos son los culpables finales |
 
 ---
 
@@ -191,7 +191,7 @@ Se creó la tabla `alertas_registro`. Cada registro de tráfico recibe 15 bander
 
 **Cómo se eligieron los umbrales:**
 - **1,5 × p99,9.** En lugar de una cifra fija, se toma el percentil 99,9 de los propios datos y se le da un 50 % de margen. Así nada normal queda marcado. Como hay un hueco entre 3 y 59 MB, cualquier umbral razonable en ese hueco da el mismo resultado.
-- **Relación mayor que 3.** El gráfico 09 muestra que 7 195 216 registros tienen una relación subida/bajada de 3,0 o menos. Por encima de 3 solo aparecen tres valores exactos: 3,25, 6,00 y 6,50.
+- **Relación mayor que 3.** El [gráfico 09](artefactos/graficos/09_ratio_subida_bajada.png) muestra que 7 195 216 registros tienen una relación subida/bajada de 3,0 o menos. Por encima de 3 solo aparecen tres valores exactos: 3,25, 6,00 y 6,50.
 
 ### 6.2 Valores físicamente imposibles
 No hay ninguno: ni duraciones negativas, ni bytes negativos, ni bytes sin duración. El registro con más tráfico (65 MB de subida y 20 MB de bajada en 60 s) equivale a **11,33 Mbps**, que es posible para una conexión Wi-Fi.
@@ -208,13 +208,13 @@ No hay ninguno: ni duraciones negativas, ni bytes negativos, ni bytes sin duraci
 | 119 | 40 | 4 | Les falta el minuto 21:58 y tienen uno a las 22:00. Es un **desfase de reloj de un minuto**, y en ese minuto suben 65 MB |
 | 108 | 24 | 4 | **Llegan exactamente a las 20:12** en 6 eventos. Su consumo es normal (menos de 3 MB) |
 
-Los 4 usuarios del desfase explican a la vez la falta del minuto 21:58 y el tráfico a las 22:00 del gráfico 02. La llegada a las 20:12 es un patrón repetido, pero no viene con consumo anómalo, así que pesa poco.
+Los 4 usuarios del desfase explican a la vez la falta del minuto 21:58 y el tráfico a las 22:00 del [gráfico 02](artefactos/graficos/02_conexiones_por_minuto.png). La llegada a las 20:12 es un patrón repetido, pero no viene con consumo anómalo, así que pesa poco.
 
 **Evento fuera de su recinto:** el 100 % de los 720 000 registros del evento de RECINTO_02 pasa por AP de RECINTO_01.
 
 ### 6.4 Grupos de usuarios y relación subida/bajada
-- **Gráfico 08 (dispersión de usuarios):** la nube normal es compacta, con unos 1,65–1,95 GB de subida y 7,55–8,05 GB de bajada por temporada. Se separan tres grupos: el del desfase de las 22:00, el de subida extrema y el de bajada extrema (20 MB/min). Los métodos estadísticos clásicos sobre la subida total de cada usuario apuntan al mismo grupo con distinta sensibilidad: el rango intercuartílico × 3 marca exactamente a los 76 usuarios con subidas de 59 MB o más, el z mayor que 3 marca 72 de ellos y el p99 se queda en 60. Por eso las reglas finales se basan en los bytes de cada minuto y no en totales.
-- **Gráfico 09 (relación subida/bajada por registro):**
+- **[Gráfico 08](artefactos/graficos/08_dispersion_cohortes_usuarios.png) (dispersión de usuarios):** la nube normal es compacta, con unos 1,65–1,95 GB de subida y 7,55–8,05 GB de bajada por temporada. Se separan tres grupos: el del desfase de las 22:00, el de subida extrema y el de bajada extrema (20 MB/min). Los métodos estadísticos clásicos sobre la subida total de cada usuario apuntan al mismo grupo con distinta sensibilidad: el rango intercuartílico × 3 marca exactamente a los 76 usuarios con subidas de 59 MB o más, el z mayor que 3 marca 72 de ellos y el p99 se queda en 60. Por eso las reglas finales se basan en los bytes de cada minuto y no en totales.
+- **[Gráfico 09](artefactos/graficos/09_ratio_subida_bajada.png) (relación subida/bajada por registro):**
 
 | Relación | Bytes | Registros | Entidades | Qué es |
 |---|---|---:|---:|---|
@@ -230,7 +230,7 @@ Los 4 usuarios del desfase explican a la vez la falta del minuto 21:58 y el trá
 - **Cuentas inactivas con tráfico:** 124 abonados (148 800 registros, 1 211 GB) y 4 empleados (4 800 registros, 38 GB). Es una alarma de control de acceso: cuentas dadas de baja siguen usando la red.
 
 ### 6.6 Serie de tiempo
-El gráfico 10 pone los 10 eventos uno detrás de otro, sin los días vacíos entre partidos. Un pico se marca cuando la subida del minuto supera la mediana del evento en más de 3,5 veces la desviación absoluta mediana (MAD), una medida de dispersión que no se distorsiona con valores extremos.
+El [gráfico 10](artefactos/graficos/10_serie_temporal_sin_huecos.png) pone los 10 eventos uno detrás de otro, sin los días vacíos entre partidos. Un pico se marca cuando la subida del minuto supera la mediana del evento en más de 3,5 veces la desviación absoluta mediana (MAD), una medida de dispersión que no se distorsiona con valores extremos.
 
 - Los **picos de subida** se concentran en los minutos 0–24 de los 6 partidos objetivo, con 14 a 19 minutos marcados por partido. En los 4 eventos base aparecen solo 3 a 5 minutos marcados, que vienen de los señuelos que emiten fuera de los partidos objetivo. El minuto 119 también sale marcado en algunos eventos por los 4 usuarios del desfase.
 - Las **caídas de conexiones** son las dos ya explicadas: el minuto 118 y el minuto 120.
@@ -239,7 +239,7 @@ El gráfico 10 pone los 10 eventos uno detrás de otro, sin los días vacíos en
 ### 6.7 Resumen y ranking de entidades
 La tabla `alertas` agrupa las banderas por regla y por entidad. Además agrega tres reglas a nivel de evento o sesión: tráfico en el evento cancelado, evento de otro recinto y sesión con minutos faltantes.
 
-El gráfico 11 compara cuántos registros y cuántas entidades afecta cada regla.
+El [gráfico 11](artefactos/graficos/11_resumen_reglas_y_entidades.png) compara cuántos registros y cuántas entidades afecta cada regla.
 
 `entidades_sospechosas` ordena **208 entidades** según cuántas reglas cumplen:
 
@@ -294,7 +294,7 @@ El reto pide los **abonados activos que, en al menos 3 de los últimos 6 partido
 | 9 | Sin autorización | No existe acreditación `VALID` para ese usuario y ese partido | `REVOKED` no autoriza, y una acreditación de otro partido no sirve |
 | 10 | Reincidencia | **3 o más partidos** que cumplan todo lo anterior | Comportamiento repetido |
 
-### 8.3 Cómo se calcula (`scripts/03_resolver_reto.py`)
+### 8.3 Cómo se calcula ([`scripts/03_resolver_reto.py`](../scripts/03_resolver_reto.py))
 1. Se eligen los 6 partidos objetivo, del 24-10 al 28-11.
 2. Se filtran los registros de esos partidos que están dentro del horario y pasan por un AP válido.
 3. Se suman subida y bajada por usuario, partido y minuto, y se dejan los minutos que cumplen las reglas 4 y 5.
@@ -324,7 +324,7 @@ Todos siguen el mismo patrón:
 La lista completa con nombres está en [`resultados/reto_abonados.csv`](resultados/reto_abonados.csv).
 
 ### 8.5 Cómo se comprobó el resultado
-**Prueba de quitar una regla a la vez.** Se repitió el cálculo diez veces, cada vez sin una de las reglas, y se contaron los usuarios que entrarían de más (gráfico 12):
+**Prueba de quitar una regla a la vez.** Se repitió el cálculo diez veces, cada vez sin una de las reglas, y se contaron los usuarios que entrarían de más ([gráfico 12](artefactos/graficos/12_reto_abonados_y_senuelos.png)):
 
 | Regla quitada | Usuarios de más | Señuelo que esa regla deja fuera |
 |---|---:|---|
@@ -404,11 +404,11 @@ jsons\.venv\Scripts\python scripts\03_resolver_reto.py
 | Archivo | Contenido |
 |---|---|
 | `jsons/operaciones.duckdb` *(no incluida en esta versión)* | Base con las tablas originales, los resúmenes `agg_*`, `alertas_registro`, `alertas`, `entidades_sospechosas`, `reto_abonados` y `reto_senuelos` |
-| `scripts/operaciones_analisis.ipynb` | El análisis completo con los 12 gráficos (`documentacion/operaciones_analisis.html` es su versión HTML) |
-| `documentacion/artefactos/graficos/` | Los gráficos en PNG, del 01 al 12 |
+| [`scripts/operaciones_analisis.ipynb`](../scripts/operaciones_analisis.ipynb) | El análisis completo con los 12 gráficos ([`documentacion/operaciones_analisis.html`](operaciones_analisis.html) es su versión HTML) |
+| `documentacion/artefactos/graficos/` | Los gráficos en PNG, del [`01`](artefactos/graficos/01_trafico_por_minuto.png) al [`12`](artefactos/graficos/12_reto_abonados_y_senuelos.png) |
 | `documentacion/artefactos/capturas_vm/` | Las 30 capturas del proceso en la VM (ver [PROCESO_VM.md](PROCESO_VM.md)) |
-| `documentacion/resultados/reto_abonados.csv` | Los 24 abonados con nombre, partidos y acreditaciones |
-| `documentacion/resultados/reto_senuelos.csv` | La prueba de quitar una regla a la vez |
-| `documentacion/resultados/reto_clave.txt` | La cadena, el SHA-256 y la clave |
-| `documentacion/resultados/entidades_sospechosas.csv`, `alertas.csv`, `alertas_registro.parquet` | Las alarmas de la Fase 5. El parquet no se incluye en esta versión; el notebook lo regenera |
-| `HALLAZGOS.md` | Resumen corto de los hallazgos |
+| [`documentacion/resultados/reto_abonados.csv`](resultados/reto_abonados.csv) | Los 24 abonados con nombre, partidos y acreditaciones |
+| [`documentacion/resultados/reto_senuelos.csv`](resultados/reto_senuelos.csv) | La prueba de quitar una regla a la vez |
+| [`documentacion/resultados/reto_clave.txt`](resultados/reto_clave.txt) | La cadena, el SHA-256 y la clave |
+| [`documentacion/resultados/entidades_sospechosas.csv`](resultados/entidades_sospechosas.csv), [`alertas.csv`](resultados/alertas.csv), `alertas_registro.parquet` | Las alarmas de la Fase 5. El parquet no se incluye en esta versión; el notebook lo regenera |
+| [`HALLAZGOS.md`](HALLAZGOS.md) | Resumen corto de los hallazgos |
